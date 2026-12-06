@@ -1,43 +1,43 @@
 # Contributions
 
-Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other people's repositories. Updated automatically every day. Last updated: 5 Dec 2026.
+Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other people's repositories. Updated automatically every day. Last updated: 6 Dec 2026.
 
-**32** pull requests · **14** merged · **10** open · **30** repos · **1121k** stars on those repos
+**32** pull requests · **15** merged · **9** open · **30** repos · **1123k** stars on those repos
 
 ## Repos
 
 | Repo | Language | Stars | PRs | Merged | Open |
 |---|---|---|---|---|---|
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python | ★ 157k | [1](https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python | ★ 158k | [1](https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) | Python | ★ 81.6k | [1](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | TypeScript | ★ 81.0k | [1](https://github.com/hoppscotch/hoppscotch/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | TypeScript | ★ 77.7k | [1](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | ★ 76.8k | [2](https://github.com/Alishahryar1/free-claude-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | TypeScript | ★ 81.1k | [1](https://github.com/hoppscotch/hoppscotch/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | TypeScript | ★ 77.9k | [1](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | ★ 77.6k | [2](https://github.com/Alishahryar1/free-claude-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | JavaScript | ★ 67.9k | [1](https://github.com/chartjs/Chart.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Python | ★ 65.7k | [1](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [multica-ai/multica](https://github.com/multica-ai/multica) | Go | ★ 59.2k | [1](https://github.com/multica-ai/multica/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Python | ★ 65.9k | [1](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [multica-ai/multica](https://github.com/multica-ai/multica) | Go | ★ 59.3k | [1](https://github.com/multica-ai/multica/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Rust | ★ 49.4k | [2](https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [pixijs/pixijs](https://github.com/pixijs/pixijs) | TypeScript | ★ 49.0k | [1](https://github.com/pixijs/pixijs/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Rust | ★ 48.9k | [2](https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | ★ 48.0k | [1](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | ★ 48.0k | [1](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | TypeScript | ★ 45.0k | [1](https://github.com/Crosstalk-Solutions/project-nomad/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [vuetifyjs/vuetify](https://github.com/vuetifyjs/vuetify) | TypeScript | ★ 41.0k | [1](https://github.com/vuetifyjs/vuetify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [videojs/video.js](https://github.com/videojs/video.js) | TypeScript | ★ 40.3k | [1](https://github.com/videojs/video.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | Python | ★ 29.1k | [1](https://github.com/reflex-dev/reflex/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Rust | ★ 28.2k | [1](https://github.com/vercel-labs/agent-desktop/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Rust | ★ 28.3k | [1](https://github.com/vercel-labs/agent-desktop/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) | TypeScript | ★ 21.4k | [1](https://github.com/xtermjs/xterm.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) | Go | ★ 16.5k | [1](https://github.com/Billionmail/BillionMail/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [puckeditor/puck](https://github.com/puckeditor/puck) | TypeScript | ★ 13.8k | [1](https://github.com/puckeditor/puck/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [vega/vega](https://github.com/vega/vega) | JavaScript | ★ 12.1k | [1](https://github.com/vega/vega/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [is-a-dev/register](https://github.com/is-a-dev/register) | JavaScript | ★ 12.0k | [1](https://github.com/is-a-dev/register/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
+| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Python | ★ 9.5k | [1](https://github.com/beenuar/AiSOC/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [spyder-ide/spyder](https://github.com/spyder-ide/spyder) | Python | ★ 9.4k | [1](https://github.com/spyder-ide/spyder/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Python | ★ 9.4k | [1](https://github.com/beenuar/AiSOC/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | TypeScript | ★ 8.6k | [1](https://github.com/JetBrains/thinkrail/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) | JavaScript | ★ 6.7k | [1](https://github.com/crocodilestick/Calibre-Web-Automated/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [code-charity/youtube](https://github.com/code-charity/youtube) | JavaScript | ★ 4.7k | [1](https://github.com/code-charity/youtube/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [morpheus65535/bazarr](https://github.com/morpheus65535/bazarr) | Python | ★ 4.5k | [1](https://github.com/morpheus65535/bazarr/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | TypeScript | ★ 4.0k | [1](https://github.com/lingdojo/kana-dojo/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [yamada-ui/yamada-ui](https://github.com/yamada-ui/yamada-ui) | TypeScript | ★ 1.0k | [1](https://github.com/yamada-ui/yamada-ui/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
-| [ashhal-kaleem/ai-derm-assistant](https://github.com/ashhal-kaleem/ai-derm-assistant) | Python | ★ 1 | [1](https://github.com/ashhal-kaleem/ai-derm-assistant/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [ashhal-kaleem/ai-derm-assistant](https://github.com/ashhal-kaleem/ai-derm-assistant) | Python | ★ 2 | [1](https://github.com/ashhal-kaleem/ai-derm-assistant/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 
 ## Pull requests
 
@@ -48,7 +48,7 @@ Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other p
 | ⚪ Closed | [fix(vega-label): mark placed labels in the inside-anchor bitmap](https://github.com/vega/vega/pull/4386) #4386 | Fix | [vega/vega](https://github.com/vega/vega) | 7 Nov 2026 |
 | 🟣 Merged | [fix: handle document pointer targets while dragging in Firefox](https://github.com/puckeditor/puck/pull/1903) #1903 | Fix | [puckeditor/puck](https://github.com/puckeditor/puck) | 7 Nov 2026 |
 | 🟢 Open | [Keep hovered link when unrelated rows re-render](https://github.com/xtermjs/xterm.js/pull/6301) #6301 | Fix | [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) | 7 Nov 2026 |
-| 🟢 Open | [fix(agent): keep object type and properties when Gemini schema has anyOf](https://github.com/AstrBotDevs/AstrBot/pull/11030) #11030 | Fix | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 7 Nov 2026 |
+| 🟣 Merged | [fix(agent): keep object type and properties when Gemini schema has anyOf](https://github.com/AstrBotDevs/AstrBot/pull/11030) #11030 | Fix | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 7 Nov 2026 |
 | 🟣 Merged | [Fixed OpenAI-compatible translator failing with HTTP 400 on endpoints that reject chat_template_kwargs](https://github.com/morpheus65535/bazarr/pull/3711) #3711 | – | [morpheus65535/bazarr](https://github.com/morpheus65535/bazarr) | 6 Nov 2026 |
 | 🟢 Open | [fix: refresh a container's subtree when cacheAsTexture is turned off](https://github.com/pixijs/pixijs/pull/12367) #12367 | Fix | [pixijs/pixijs](https://github.com/pixijs/pixijs) | 6 Nov 2026 |
 | 🟢 Open | [fix(ingest): keep ProcessLock exclusive when a contender fails](https://github.com/crocodilestick/Calibre-Web-Automated/pull/1659) #1659 | Fix | [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) | 6 Nov 2026 |
