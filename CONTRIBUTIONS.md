@@ -1,8 +1,8 @@
 # Contributions
 
-Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other people's repositories. Updated automatically every day. Last updated: 13 Dec 2026.
+Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other people's repositories. Updated automatically every day. Last updated: 14 Dec 2026.
 
-**32** pull requests · **15** merged · **9** open · **30** repos · **1137k** stars on those repos
+**32** pull requests · **16** merged · **8** open · **30** repos · **1139k** stars on those repos
 
 ## Repos
 
@@ -10,26 +10,26 @@ Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other p
 |---|---|---|---|---|---|
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python | ★ 161k | [1](https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) | Python | ★ 81.8k | [1](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | TypeScript | ★ 81.1k | [1](https://github.com/hoppscotch/hoppscotch/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | ★ 79.4k | [2](https://github.com/Alishahryar1/free-claude-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | TypeScript | ★ 79.3k | [1](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | TypeScript | ★ 81.1k | [1](https://github.com/hoppscotch/hoppscotch/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | ★ 79.9k | [2](https://github.com/Alishahryar1/free-claude-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | TypeScript | ★ 79.5k | [1](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | JavaScript | ★ 67.9k | [1](https://github.com/chartjs/Chart.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Python | ★ 67.2k | [1](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [multica-ai/multica](https://github.com/multica-ai/multica) | Go | ★ 60.3k | [1](https://github.com/multica-ai/multica/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Rust | ★ 52.3k | [2](https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Python | ★ 67.4k | [1](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [multica-ai/multica](https://github.com/multica-ai/multica) | Go | ★ 60.4k | [1](https://github.com/multica-ai/multica/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Rust | ★ 52.6k | [2](https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [pixijs/pixijs](https://github.com/pixijs/pixijs) | TypeScript | ★ 49.1k | [1](https://github.com/pixijs/pixijs/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | ★ 48.4k | [1](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | TypeScript | ★ 45.5k | [1](https://github.com/Crosstalk-Solutions/project-nomad/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [vuetifyjs/vuetify](https://github.com/vuetifyjs/vuetify) | TypeScript | ★ 41.1k | [1](https://github.com/vuetifyjs/vuetify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [videojs/video.js](https://github.com/videojs/video.js) | TypeScript | ★ 40.3k | [1](https://github.com/videojs/video.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | Python | ★ 29.1k | [1](https://github.com/reflex-dev/reflex/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Rust | ★ 28.9k | [1](https://github.com/vercel-labs/agent-desktop/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Rust | ★ 29.0k | [1](https://github.com/vercel-labs/agent-desktop/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) | TypeScript | ★ 21.4k | [1](https://github.com/xtermjs/xterm.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) | Go | ★ 16.5k | [1](https://github.com/Billionmail/BillionMail/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [puckeditor/puck](https://github.com/puckeditor/puck) | TypeScript | ★ 13.9k | [1](https://github.com/puckeditor/puck/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [is-a-dev/register](https://github.com/is-a-dev/register) | JavaScript | ★ 12.1k | [1](https://github.com/is-a-dev/register/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [vega/vega](https://github.com/vega/vega) | JavaScript | ★ 12.1k | [1](https://github.com/vega/vega/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
-| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Python | ★ 9.9k | [1](https://github.com/beenuar/AiSOC/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Python | ★ 10.0k | [1](https://github.com/beenuar/AiSOC/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [spyder-ide/spyder](https://github.com/spyder-ide/spyder) | Python | ★ 9.4k | [1](https://github.com/spyder-ide/spyder/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | TypeScript | ★ 8.6k | [1](https://github.com/JetBrains/thinkrail/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) | JavaScript | ★ 6.8k | [1](https://github.com/crocodilestick/Calibre-Web-Automated/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
@@ -57,7 +57,7 @@ Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other p
 | 🟣 Merged | [PR: Restore Go to line item in the Search menu (Editor)](https://github.com/spyder-ide/spyder/pull/26499) #26499 | – | [spyder-ide/spyder](https://github.com/spyder-ide/spyder) | 5 Nov 2026 |
 | ⚪ Closed | [fix: handle the complete upload response once it loads](https://github.com/reflex-dev/reflex/pull/7744) #7744 | Fix | [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | 5 Nov 2026 |
 | 🟣 Merged | [fix(VVideo): fall back to native video fullscreen on iPhone](https://github.com/vuetifyjs/vuetify/pull/23357) #23357 | Fix | [vuetifyjs/vuetify](https://github.com/vuetifyjs/vuetify) | 5 Nov 2026 |
-| 🟢 Open | [fix(common): avoid trailing zero bytes when decoding `base64`](https://github.com/hoppscotch/hoppscotch/pull/6777) #6777 | Fix | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 5 Nov 2026 |
+| 🟣 Merged | [fix(common): avoid trailing zero bytes when decoding `base64`](https://github.com/hoppscotch/hoppscotch/pull/6777) #6777 | Fix | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 5 Nov 2026 |
 | 🟣 Merged | [fix(llm): force temperature 1.0 for gpt-6 and fall back when reasoning_effort rejects tools](https://github.com/HKUDS/DeepTutor/pull/2446) #2446 | Fix | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 5 Nov 2026 |
 | 🟣 Merged | [fix(web): seed required connector selects with their first option](https://github.com/beenuar/AiSOC/pull/1688) #1688 | Fix | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | 4 Nov 2026 |
 | 🟣 Merged | [MUL-8597 fix(editor): re-sign download of CDN images quoted from another comment](https://github.com/multica-ai/multica/pull/9920) #9920 | – | [multica-ai/multica](https://github.com/multica-ai/multica) | 4 Nov 2026 |
