@@ -27,10 +27,10 @@ Fixes and features for open-source projects I use.
 
 <p>
 <a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-prs.svg" /><img src="contrib/light/stat-prs.svg" width="19%" alt="Pull requests: 32" /></picture></a>
-<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Amerged&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-merged.svg" /><img src="contrib/light/stat-merged.svg" width="19%" alt="Merged: 16" /></picture></a>
-<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Aopen&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-open.svg" /><img src="contrib/light/stat-open.svg" width="19%" alt="Open: 8" /></picture></a>
+<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Amerged&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-merged.svg" /><img src="contrib/light/stat-merged.svg" width="19%" alt="Merged: 17" /></picture></a>
+<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Aopen&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-open.svg" /><img src="contrib/light/stat-open.svg" width="19%" alt="Open: 7" /></picture></a>
 <a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-repos.svg" /><img src="contrib/light/stat-repos.svg" width="19%" alt="Repositories: 30" /></picture></a>
-<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-stars.svg" /><img src="contrib/light/stat-stars.svg" width="19%" alt="Stars on those repos: 1146k" /></picture></a>
+<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-stars.svg" /><img src="contrib/light/stat-stars.svg" width="19%" alt="Stars on those repos: 1147k" /></picture></a>
 </p>
 
 <a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Amerged&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/h-merged.svg" /><img src="contrib/light/h-merged.svg" width="100%" alt="Merged" /></picture></a>
@@ -52,7 +52,7 @@ Fixes and features for open-source projects I use.
 <a href="https://github.com/ashhal-kaleem/ai-derm-assistant/pull/18"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-0.svg" /><img src="contrib/light/recent-0.svg" width="100%" alt="feat(model): replace legacy model with v3 three-model ensemble" /></picture></a><br>
 <a href="https://github.com/xtermjs/xterm.js/pull/6301"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-1.svg" /><img src="contrib/light/recent-1.svg" width="100%" alt="Keep hovered link when unrelated rows re-render" /></picture></a><br>
 <a href="https://github.com/pixijs/pixijs/pull/12367"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-2.svg" /><img src="contrib/light/recent-2.svg" width="100%" alt="fix: refresh a container's subtree when cacheAsTexture is turned off" /></picture></a><br>
-<a href="https://github.com/crocodilestick/Calibre-Web-Automated/pull/1659"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-3.svg" /><img src="contrib/light/recent-3.svg" width="100%" alt="fix(ingest): keep ProcessLock exclusive when a contender fails" /></picture></a>
+<a href="https://github.com/Billionmail/BillionMail/pull/395"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-3.svg" /><img src="contrib/light/recent-3.svg" width="100%" alt="fix(stats): use delivered mail as click_rate denominator in overview chart" /></picture></a>
 
-<p align="right"><sub>Updated daily · last update 19 Dec 2026</sub></p>
+<p align="right"><sub>Updated daily · last update 20 Dec 2026</sub></p>
 <!--CONTRIB:END-->
