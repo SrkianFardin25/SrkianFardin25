@@ -26,11 +26,11 @@ I design in Figma and build frontends in Flutter and Next.js. Founder & CEO of I
 Fixes and features for open-source projects I use.
 
 <p>
-<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-prs.svg" /><img src="contrib/light/stat-prs.svg" width="19%" alt="Pull requests: 32" /></picture></a>
+<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-prs.svg" /><img src="contrib/light/stat-prs.svg" width="19%" alt="Pull requests: 34" /></picture></a>
 <a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Amerged&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-merged.svg" /><img src="contrib/light/stat-merged.svg" width="19%" alt="Merged: 17" /></picture></a>
-<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Aopen&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-open.svg" /><img src="contrib/light/stat-open.svg" width="19%" alt="Open: 7" /></picture></a>
-<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-repos.svg" /><img src="contrib/light/stat-repos.svg" width="19%" alt="Repositories: 30" /></picture></a>
-<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-stars.svg" /><img src="contrib/light/stat-stars.svg" width="19%" alt="Stars on those repos: 1152k" /></picture></a>
+<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Aopen&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-open.svg" /><img src="contrib/light/stat-open.svg" width="19%" alt="Open: 8" /></picture></a>
+<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-repos.svg" /><img src="contrib/light/stat-repos.svg" width="19%" alt="Repositories: 32" /></picture></a>
+<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-stars.svg" /><img src="contrib/light/stat-stars.svg" width="19%" alt="Stars on those repos: 1200k" /></picture></a>
 </p>
 
 <a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Amerged&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/h-merged.svg" /><img src="contrib/light/h-merged.svg" width="100%" alt="Merged" /></picture></a>
@@ -39,20 +39,20 @@ Fixes and features for open-source projects I use.
 <a href="https://github.com/puckeditor/puck/pull/1903"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/merged-1.svg" /><img src="contrib/light/merged-1.svg" width="100%" alt="fix: handle document pointer targets while dragging in Firefox" /></picture></a><br>
 <a href="https://github.com/AstrBotDevs/AstrBot/pull/11030"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/merged-2.svg" /><img src="contrib/light/merged-2.svg" width="100%" alt="fix(agent): keep object type and properties when Gemini schema has anyOf" /></picture></a>
 
-<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/h-repos.svg" /><img src="contrib/light/h-repos.svg" width="100%" alt="Repositories: see all 30" /></picture></a>
+<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/h-repos.svg" /><img src="contrib/light/h-repos.svg" width="100%" alt="Repositories: see all 32" /></picture></a>
 
 <p>
 <a href="https://github.com/abi/screenshot-to-code"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/repo-0.svg" /><img src="contrib/light/repo-0.svg" width="32%" alt="abi/screenshot-to-code" /></picture></a>
 <a href="https://github.com/Alishahryar1/free-claude-code"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/repo-1.svg" /><img src="contrib/light/repo-1.svg" width="32%" alt="Alishahryar1/free-claude-code" /></picture></a>
-<a href="https://github.com/hoppscotch/hoppscotch"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/repo-2.svg" /><img src="contrib/light/repo-2.svg" width="32%" alt="hoppscotch/hoppscotch" /></picture></a>
+<a href="https://github.com/remotion-dev/remotion"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/repo-2.svg" /><img src="contrib/light/repo-2.svg" width="32%" alt="remotion-dev/remotion" /></picture></a>
 </p>
 
-<a href="./CONTRIBUTIONS.md#pull-requests"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/h-recent.svg" /><img src="contrib/light/h-recent.svg" width="100%" alt="Recent: see all 32 pull requests" /></picture></a>
+<a href="./CONTRIBUTIONS.md#pull-requests"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/h-recent.svg" /><img src="contrib/light/h-recent.svg" width="100%" alt="Recent: see all 34 pull requests" /></picture></a>
 
-<a href="https://github.com/ashhal-kaleem/ai-derm-assistant/pull/18"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-0.svg" /><img src="contrib/light/recent-0.svg" width="100%" alt="feat(model): replace legacy model with v3 three-model ensemble" /></picture></a><br>
-<a href="https://github.com/xtermjs/xterm.js/pull/6301"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-1.svg" /><img src="contrib/light/recent-1.svg" width="100%" alt="Keep hovered link when unrelated rows re-render" /></picture></a><br>
-<a href="https://github.com/pixijs/pixijs/pull/12367"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-2.svg" /><img src="contrib/light/recent-2.svg" width="100%" alt="fix: refresh a container's subtree when cacheAsTexture is turned off" /></picture></a><br>
-<a href="https://github.com/Billionmail/BillionMail/pull/395"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-3.svg" /><img src="contrib/light/recent-3.svg" width="100%" alt="fix(stats): use delivered mail as click_rate denominator in overview chart" /></picture></a>
+<a href="https://github.com/jackwener/OpenCLI/pull/3103"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-0.svg" /><img src="contrib/light/recent-0.svg" width="100%" alt="fix(bilibili): skip paid-course rows in video search" /></picture></a><br>
+<a href="https://github.com/ashhal-kaleem/ai-derm-assistant/pull/18"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-1.svg" /><img src="contrib/light/recent-1.svg" width="100%" alt="feat(model): replace legacy model with v3 three-model ensemble" /></picture></a><br>
+<a href="https://github.com/xtermjs/xterm.js/pull/6301"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-2.svg" /><img src="contrib/light/recent-2.svg" width="100%" alt="Keep hovered link when unrelated rows re-render" /></picture></a><br>
+<a href="https://github.com/pixijs/pixijs/pull/12367"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-3.svg" /><img src="contrib/light/recent-3.svg" width="100%" alt="fix: refresh a container's subtree when cacheAsTexture is turned off" /></picture></a>
 
-<p align="right"><sub>Updated daily · last update 23 Dec 2026</sub></p>
+<p align="right"><sub>Updated daily · last update 24 Dec 2026</sub></p>
 <!--CONTRIB:END-->
