@@ -26,11 +26,11 @@ I design in Figma and build frontends in Flutter and Next.js. Founder & CEO of I
 Fixes and features for open-source projects I use.
 
 <p>
-<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-prs.svg" /><img src="contrib/light/stat-prs.svg" width="19%" alt="Pull requests: 39" /></picture></a>
+<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-prs.svg" /><img src="contrib/light/stat-prs.svg" width="19%" alt="Pull requests: 41" /></picture></a>
 <a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Amerged&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-merged.svg" /><img src="contrib/light/stat-merged.svg" width="19%" alt="Merged: 17" /></picture></a>
-<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Aopen&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-open.svg" /><img src="contrib/light/stat-open.svg" width="19%" alt="Open: 13" /></picture></a>
-<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-repos.svg" /><img src="contrib/light/stat-repos.svg" width="19%" alt="Repositories: 37" /></picture></a>
-<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-stars.svg" /><img src="contrib/light/stat-stars.svg" width="19%" alt="Stars on those repos: 1404k" /></picture></a>
+<a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Aopen&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-open.svg" /><img src="contrib/light/stat-open.svg" width="19%" alt="Open: 14" /></picture></a>
+<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-repos.svg" /><img src="contrib/light/stat-repos.svg" width="19%" alt="Repositories: 39" /></picture></a>
+<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/stat-stars.svg" /><img src="contrib/light/stat-stars.svg" width="19%" alt="Stars on those repos: 1482k" /></picture></a>
 </p>
 
 <a href="https://github.com/search?q=author%3ASrkianFardin25+is%3Apr+-user%3ASrkianFardin25+is%3Amerged&type=pullrequests&s=created&o=desc"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/h-merged.svg" /><img src="contrib/light/h-merged.svg" width="100%" alt="Merged" /></picture></a>
@@ -39,20 +39,20 @@ Fixes and features for open-source projects I use.
 <a href="https://github.com/puckeditor/puck/pull/1903"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/merged-1.svg" /><img src="contrib/light/merged-1.svg" width="100%" alt="fix: handle document pointer targets while dragging in Firefox" /></picture></a><br>
 <a href="https://github.com/AstrBotDevs/AstrBot/pull/11030"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/merged-2.svg" /><img src="contrib/light/merged-2.svg" width="100%" alt="fix(agent): keep object type and properties when Gemini schema has anyOf" /></picture></a>
 
-<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/h-repos.svg" /><img src="contrib/light/h-repos.svg" width="100%" alt="Repositories: see all 37" /></picture></a>
+<a href="./CONTRIBUTIONS.md#repos"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/h-repos.svg" /><img src="contrib/light/h-repos.svg" width="100%" alt="Repositories: see all 39" /></picture></a>
 
 <p>
 <a href="https://github.com/JuliusBrussee/caveman"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/repo-0.svg" /><img src="contrib/light/repo-0.svg" width="32%" alt="JuliusBrussee/caveman" /></picture></a>
-<a href="https://github.com/abi/screenshot-to-code"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/repo-1.svg" /><img src="contrib/light/repo-1.svg" width="32%" alt="abi/screenshot-to-code" /></picture></a>
-<a href="https://github.com/Alishahryar1/free-claude-code"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/repo-2.svg" /><img src="contrib/light/repo-2.svg" width="32%" alt="Alishahryar1/free-claude-code" /></picture></a>
+<a href="https://github.com/Alishahryar1/free-claude-code"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/repo-1.svg" /><img src="contrib/light/repo-1.svg" width="32%" alt="Alishahryar1/free-claude-code" /></picture></a>
+<a href="https://github.com/abi/screenshot-to-code"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/repo-2.svg" /><img src="contrib/light/repo-2.svg" width="32%" alt="abi/screenshot-to-code" /></picture></a>
 </p>
 
-<a href="./CONTRIBUTIONS.md#pull-requests"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/h-recent.svg" /><img src="contrib/light/h-recent.svg" width="100%" alt="Recent: see all 39 pull requests" /></picture></a>
+<a href="./CONTRIBUTIONS.md#pull-requests"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/h-recent.svg" /><img src="contrib/light/h-recent.svg" width="100%" alt="Recent: see all 41 pull requests" /></picture></a>
 
-<a href="https://github.com/statamic/cms/pull/16301"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-0.svg" /><img src="contrib/light/recent-0.svg" width="100%" alt="[6.x] Make the slug Regenerate button work when automatic generation is off" /></picture></a><br>
-<a href="https://github.com/mozilla/pdf.js/pull/22847"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-1.svg" /><img src="contrib/light/recent-1.svg" width="100%" alt="Apply an explicit canvasMaxAreaInBytes to images up to 2048x2048" /></picture></a><br>
-<a href="https://github.com/huntabyte/bits-ui/pull/2387"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-2.svg" /><img src="contrib/light/recent-2.svg" width="100%" alt="fix(Select): don't select an item when a press on a scroll button ends on it" /></picture></a><br>
-<a href="https://github.com/pocket-id/pocket-id/pull/2066"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-3.svg" /><img src="contrib/light/recent-3.svg" width="100%" alt="fix: block sign-up in browsers without passkey support" /></picture></a>
+<a href="https://github.com/docling-project/docling/pull/6292"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-0.svg" /><img src="contrib/light/recent-0.svg" width="100%" alt="fix(vlm): ignore &lt;/doclang&gt; inside CDATA when extracting the DocLang fragment" /></picture></a><br>
+<a href="https://github.com/dockview/dockview/pull/1892"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-1.svg" /><img src="contrib/light/recent-1.svg" width="100%" alt="fix(angular): set panel inputs before the component's first change detection" /></picture></a><br>
+<a href="https://github.com/statamic/cms/pull/16301"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-2.svg" /><img src="contrib/light/recent-2.svg" width="100%" alt="[6.x] Make the slug Regenerate button work when automatic generation is off" /></picture></a><br>
+<a href="https://github.com/huntabyte/bits-ui/pull/2387"><picture><source media="(prefers-color-scheme: dark)" srcset="contrib/dark/recent-3.svg" /><img src="contrib/light/recent-3.svg" width="100%" alt="fix(Select): don't select an item when a press on a scroll button ends on it" /></picture></a>
 
-<p align="right"><sub>Updated daily · last update 25 Dec 2026</sub></p>
+<p align="right"><sub>Updated daily · last update 26 Dec 2026</sub></p>
 <!--CONTRIB:END-->
