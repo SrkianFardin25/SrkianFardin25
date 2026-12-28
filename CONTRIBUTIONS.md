@@ -1,39 +1,39 @@
 # Contributions
 
-Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other people's repositories. Updated automatically every day. Last updated: 27 Dec 2026.
+Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other people's repositories. Updated automatically every day. Last updated: 28 Dec 2026.
 
-**43** pull requests · **17** merged · **15** open · **41** repos · **1523k** stars on those repos
+**44** pull requests · **18** merged · **14** open · **42** repos · **1528k** stars on those repos
 
 ## Repos
 
 | Repo | Language | Stars | PRs | Merged | Open |
 |---|---|---|---|---|---|
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python | ★ 165k | [1](https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python | ★ 166k | [1](https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Go | ★ 129k | [1](https://github.com/JuliusBrussee/caveman/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | ★ 82.3k | [2](https://github.com/Alishahryar1/free-claude-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) | Python | ★ 81.9k | [1](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | TypeScript | ★ 81.8k | [1](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | ★ 82.5k | [2](https://github.com/Alishahryar1/free-claude-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | TypeScript | ★ 82.0k | [1](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) | Python | ★ 82.0k | [1](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | TypeScript | ★ 81.2k | [1](https://github.com/hoppscotch/hoppscotch/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [docling-project/docling](https://github.com/docling-project/docling) | Python | ★ 72.5k | [1](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Python | ★ 69.4k | [1](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Python | ★ 69.6k | [1](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | JavaScript | ★ 67.9k | [1](https://github.com/chartjs/Chart.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [multica-ai/multica](https://github.com/multica-ai/multica) | Go | ★ 61.9k | [1](https://github.com/multica-ai/multica/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Rust | ★ 56.3k | [2](https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [multica-ai/multica](https://github.com/multica-ai/multica) | Go | ★ 62.1k | [1](https://github.com/multica-ai/multica/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Rust | ★ 56.6k | [2](https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | JavaScript | ★ 54.3k | [1](https://github.com/mozilla/pdf.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [pixijs/pixijs](https://github.com/pixijs/pixijs) | TypeScript | ★ 49.4k | [1](https://github.com/pixijs/pixijs/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | ★ 48.9k | [1](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | TypeScript | ★ 46.2k | [1](https://github.com/Crosstalk-Solutions/project-nomad/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | TypeScript | ★ 46.3k | [1](https://github.com/Crosstalk-Solutions/project-nomad/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [vuetifyjs/vuetify](https://github.com/vuetifyjs/vuetify) | TypeScript | ★ 41.1k | [1](https://github.com/vuetifyjs/vuetify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [videojs/video.js](https://github.com/videojs/video.js) | TypeScript | ★ 40.4k | [1](https://github.com/videojs/video.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | ★ 34.0k | [1](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | ★ 34.1k | [1](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | JavaScript | ★ 33.9k | [1](https://github.com/jackwener/OpenCLI/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Rust | ★ 29.6k | [1](https://github.com/vercel-labs/agent-desktop/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
+| [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | Rust | ★ 29.7k | [1](https://github.com/vercel-labs/agent-desktop/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [reflex-dev/reflex](https://github.com/reflex-dev/reflex) | Python | ★ 29.1k | [1](https://github.com/reflex-dev/reflex/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) | TypeScript | ★ 21.5k | [1](https://github.com/xtermjs/xterm.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) | Go | ★ 16.6k | [1](https://github.com/Billionmail/BillionMail/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [puckeditor/puck](https://github.com/puckeditor/puck) | TypeScript | ★ 13.9k | [1](https://github.com/puckeditor/puck/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | JavaScript | ★ 12.6k | [1](https://github.com/open-gsd/gsd-core/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
-| [is-a-dev/register](https://github.com/is-a-dev/register) | JavaScript | ★ 12.2k | [1](https://github.com/is-a-dev/register/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
+| [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | JavaScript | ★ 12.7k | [1](https://github.com/open-gsd/gsd-core/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
+| [is-a-dev/register](https://github.com/is-a-dev/register) | JavaScript | ★ 12.3k | [1](https://github.com/is-a-dev/register/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [vega/vega](https://github.com/vega/vega) | JavaScript | ★ 12.1k | [1](https://github.com/vega/vega/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) | Go | ★ 11.3k | [1](https://github.com/pocket-id/pocket-id/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Python | ★ 9.7k | [1](https://github.com/beenuar/AiSOC/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
@@ -45,8 +45,9 @@ Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other p
 | [code-charity/youtube](https://github.com/code-charity/youtube) | JavaScript | ★ 4.7k | [1](https://github.com/code-charity/youtube/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [morpheus65535/bazarr](https://github.com/morpheus65535/bazarr) | Python | ★ 4.5k | [1](https://github.com/morpheus65535/bazarr/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | TypeScript | ★ 4.1k | [1](https://github.com/lingdojo/kana-dojo/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [huntabyte/bits-ui](https://github.com/huntabyte/bits-ui) | TypeScript | ★ 3.7k | [1](https://github.com/huntabyte/bits-ui/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [huntabyte/bits-ui](https://github.com/huntabyte/bits-ui) | TypeScript | ★ 3.7k | [1](https://github.com/huntabyte/bits-ui/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [dockview/dockview](https://github.com/dockview/dockview) | TypeScript | ★ 3.6k | [1](https://github.com/dockview/dockview/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [ergochat/ergo](https://github.com/ergochat/ergo) | Go | ★ 3.4k | [1](https://github.com/ergochat/ergo/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [yamada-ui/yamada-ui](https://github.com/yamada-ui/yamada-ui) | TypeScript | ★ 1.0k | [1](https://github.com/yamada-ui/yamada-ui/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [ashhal-kaleem/ai-derm-assistant](https://github.com/ashhal-kaleem/ai-derm-assistant) | Python | ★ 2 | [1](https://github.com/ashhal-kaleem/ai-derm-assistant/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 
@@ -54,13 +55,14 @@ Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other p
 
 | Status | Pull request | Type | Repo | Date |
 |---|---|---|---|---|
+| ⚪ Closed | [NS ERASE: don't release a nick that is grouped to another account](https://github.com/ergochat/ergo/pull/2535) #2535 | – | [ergochat/ergo](https://github.com/ergochat/ergo) | 28 Dec 2026 |
 | 🟢 Open | [fix(runner): name the -resume checkpoint file in read and parse errors](https://github.com/projectdiscovery/nuclei/pull/9251) #9251 | Fix | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 27 Dec 2026 |
 | 🟢 Open | [fix(config): return an empty config when the properties file fails to decode](https://github.com/testcontainers/testcontainers-go/pull/4232) #4232 | Fix | [testcontainers/testcontainers-go](https://github.com/testcontainers/testcontainers-go) | 27 Dec 2026 |
 | 🟢 Open | [fix(vlm): ignore </doclang> inside CDATA when extracting the DocLang fragment](https://github.com/docling-project/docling/pull/6292) #6292 | Fix | [docling-project/docling](https://github.com/docling-project/docling) | 26 Dec 2026 |
 | 🟢 Open | [fix(angular): set panel inputs before the component's first change detection](https://github.com/dockview/dockview/pull/1892) #1892 | Fix | [dockview/dockview](https://github.com/dockview/dockview) | 26 Dec 2026 |
 | 🟢 Open | [[6.x] Make the slug Regenerate button work when automatic generation is off](https://github.com/statamic/cms/pull/16301) #16301 | – | [statamic/cms](https://github.com/statamic/cms) | 25 Dec 2026 |
 | ⚪ Closed | [Apply an explicit canvasMaxAreaInBytes to images up to 2048x2048](https://github.com/mozilla/pdf.js/pull/22847) #22847 | – | [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | 25 Dec 2026 |
-| 🟢 Open | [fix(Select): don't select an item when a press on a scroll button ends on it](https://github.com/huntabyte/bits-ui/pull/2387) #2387 | Fix | [huntabyte/bits-ui](https://github.com/huntabyte/bits-ui) | 25 Dec 2026 |
+| 🟣 Merged | [fix(Select): don't select an item when a press on a scroll button ends on it](https://github.com/huntabyte/bits-ui/pull/2387) #2387 | Fix | [huntabyte/bits-ui](https://github.com/huntabyte/bits-ui) | 25 Dec 2026 |
 | ⚪ Closed | [fix: block sign-up in browsers without passkey support](https://github.com/pocket-id/pocket-id/pull/2066) #2066 | Fix | [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) | 25 Dec 2026 |
 | 🟢 Open | [fix(cli): keep trailing-comma look-alikes inside JSONC string values](https://github.com/JuliusBrussee/caveman/pull/1747) #1747 | Fix | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 25 Dec 2026 |
 | ⚪ Closed | [fix(config): mask tavily_search, ref_search, perplexity and jina API keys](https://github.com/open-gsd/gsd-core/pull/7425) #7425 | Fix | [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | 24 Dec 2026 |
