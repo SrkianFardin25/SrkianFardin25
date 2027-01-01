@@ -1,28 +1,28 @@
 # Contributions
 
-Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other people's repositories. Updated automatically every day. Last updated: 31 Dec 2026.
+Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other people's repositories. Updated automatically every day. Last updated: 1 Jan 2027.
 
-**46** pull requests · **18** merged · **15** open · **44** repos · **1540k** stars on those repos
+**46** pull requests · **19** merged · **14** open · **44** repos · **1541k** stars on those repos
 
 ## Repos
 
 | Repo | Language | Stars | PRs | Merged | Open |
 |---|---|---|---|---|---|
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python | ★ 167k | [1](https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python | ★ 168k | [1](https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Go | ★ 130k | [1](https://github.com/JuliusBrussee/caveman/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | ★ 83.0k | [2](https://github.com/Alishahryar1/free-claude-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | TypeScript | ★ 82.7k | [1](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | ★ 83.2k | [2](https://github.com/Alishahryar1/free-claude-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | TypeScript | ★ 82.8k | [1](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) | Python | ★ 82.0k | [1](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | TypeScript | ★ 81.3k | [1](https://github.com/hoppscotch/hoppscotch/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [docling-project/docling](https://github.com/docling-project/docling) | Python | ★ 72.6k | [1](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Python | ★ 70.1k | [1](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [docling-project/docling](https://github.com/docling-project/docling) | Python | ★ 72.7k | [1](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Python | ★ 70.2k | [1](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | JavaScript | ★ 67.9k | [1](https://github.com/chartjs/Chart.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [multica-ai/multica](https://github.com/multica-ai/multica) | Go | ★ 62.6k | [1](https://github.com/multica-ai/multica/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Rust | ★ 57.7k | [2](https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Rust | ★ 57.9k | [2](https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | JavaScript | ★ 54.3k | [1](https://github.com/mozilla/pdf.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [pixijs/pixijs](https://github.com/pixijs/pixijs) | TypeScript | ★ 49.4k | [1](https://github.com/pixijs/pixijs/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | ★ 49.0k | [1](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | TypeScript | ★ 46.4k | [1](https://github.com/Crosstalk-Solutions/project-nomad/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | ★ 49.1k | [1](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | TypeScript | ★ 46.5k | [1](https://github.com/Crosstalk-Solutions/project-nomad/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [vuetifyjs/vuetify](https://github.com/vuetifyjs/vuetify) | TypeScript | ★ 41.1k | [1](https://github.com/vuetifyjs/vuetify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [videojs/video.js](https://github.com/videojs/video.js) | TypeScript | ★ 40.4k | [1](https://github.com/videojs/video.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | Go | ★ 34.2k | [1](https://github.com/projectdiscovery/nuclei/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
@@ -32,11 +32,11 @@ Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other p
 | [xtermjs/xterm.js](https://github.com/xtermjs/xterm.js) | TypeScript | ★ 21.5k | [1](https://github.com/xtermjs/xterm.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [Billionmail/BillionMail](https://github.com/Billionmail/BillionMail) | Go | ★ 16.6k | [1](https://github.com/Billionmail/BillionMail/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [puckeditor/puck](https://github.com/puckeditor/puck) | TypeScript | ★ 13.9k | [1](https://github.com/puckeditor/puck/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | JavaScript | ★ 12.7k | [1](https://github.com/open-gsd/gsd-core/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
+| [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | JavaScript | ★ 12.8k | [1](https://github.com/open-gsd/gsd-core/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [is-a-dev/register](https://github.com/is-a-dev/register) | JavaScript | ★ 12.3k | [1](https://github.com/is-a-dev/register/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [vega/vega](https://github.com/vega/vega) | JavaScript | ★ 12.1k | [1](https://github.com/vega/vega/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) | Go | ★ 11.4k | [1](https://github.com/pocket-id/pocket-id/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
-| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Python | ★ 10.0k | [1](https://github.com/beenuar/AiSOC/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Python | ★ 10.1k | [1](https://github.com/beenuar/AiSOC/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [spyder-ide/spyder](https://github.com/spyder-ide/spyder) | Python | ★ 9.4k | [1](https://github.com/spyder-ide/spyder/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [thinkrail/thinkrail](https://github.com/thinkrail/thinkrail) | TypeScript | ★ 8.7k | [1](https://github.com/thinkrail/thinkrail/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) | Python | ★ 7.0k | [1](https://github.com/crocodilestick/Calibre-Web-Automated/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
@@ -50,14 +50,14 @@ Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other p
 | [dockview/dockview](https://github.com/dockview/dockview) | TypeScript | ★ 3.6k | [1](https://github.com/dockview/dockview/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [ergochat/ergo](https://github.com/ergochat/ergo) | Go | ★ 3.4k | [1](https://github.com/ergochat/ergo/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [yamada-ui/yamada-ui](https://github.com/yamada-ui/yamada-ui) | TypeScript | ★ 1.0k | [1](https://github.com/yamada-ui/yamada-ui/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
-| [ashhal-kaleem/sherlock-rs](https://github.com/ashhal-kaleem/sherlock-rs) | Rust | ★ 4 | [1](https://github.com/ashhal-kaleem/sherlock-rs/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [ashhal-kaleem/sherlock-rs](https://github.com/ashhal-kaleem/sherlock-rs) | Rust | ★ 4 | [1](https://github.com/ashhal-kaleem/sherlock-rs/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [ashhal-kaleem/ai-derm-assistant](https://github.com/ashhal-kaleem/ai-derm-assistant) | Python | ★ 2 | [1](https://github.com/ashhal-kaleem/ai-derm-assistant/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 
 ## Pull requests
 
 | Status | Pull request | Type | Repo | Date |
 |---|---|---|---|---|
-| 🟢 Open | [Fix CLI validation, output, color reset, and XLSX escaping bugs](https://github.com/ashhal-kaleem/sherlock-rs/pull/2) #2 | Fix | [ashhal-kaleem/sherlock-rs](https://github.com/ashhal-kaleem/sherlock-rs) | 30 Dec 2026 |
+| 🟣 Merged | [Fix CLI validation, output, color reset, and XLSX escaping bugs](https://github.com/ashhal-kaleem/sherlock-rs/pull/2) #2 | Fix | [ashhal-kaleem/sherlock-rs](https://github.com/ashhal-kaleem/sherlock-rs) | 30 Dec 2026 |
 | 🟢 Open | [Explain a missing NVML library on GPU-less machines](https://github.com/wookayin/gpustat/pull/200) #200 | – | [wookayin/gpustat](https://github.com/wookayin/gpustat) | 29 Dec 2026 |
 | ⚪ Closed | [NS ERASE: don't release a nick that is grouped to another account](https://github.com/ergochat/ergo/pull/2535) #2535 | – | [ergochat/ergo](https://github.com/ergochat/ergo) | 28 Dec 2026 |
 | 🟢 Open | [fix(runner): name the -resume checkpoint file in read and parse errors](https://github.com/projectdiscovery/nuclei/pull/9251) #9251 | Fix | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | 27 Dec 2026 |
