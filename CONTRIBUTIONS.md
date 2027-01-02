@@ -1,8 +1,8 @@
 # Contributions
 
-Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other people's repositories. Updated automatically every day. Last updated: 1 Jan 2027.
+Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other people's repositories. Updated automatically every day. Last updated: 2 Jan 2027.
 
-**46** pull requests · **19** merged · **14** open · **44** repos · **1541k** stars on those repos
+**46** pull requests · **19** merged · **14** open · **44** repos · **1544k** stars on those repos
 
 ## Repos
 
@@ -10,15 +10,15 @@ Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other p
 |---|---|---|---|---|---|
 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Python | ★ 168k | [1](https://github.com/Graphify-Labs/graphify/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Go | ★ 130k | [1](https://github.com/JuliusBrussee/caveman/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | ★ 83.2k | [2](https://github.com/Alishahryar1/free-claude-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | TypeScript | ★ 82.8k | [1](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | ★ 83.3k | [2](https://github.com/Alishahryar1/free-claude-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | TypeScript | ★ 83.0k | [1](https://github.com/remotion-dev/remotion/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [abi/screenshot-to-code](https://github.com/abi/screenshot-to-code) | Python | ★ 82.0k | [1](https://github.com/abi/screenshot-to-code/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | TypeScript | ★ 81.3k | [1](https://github.com/hoppscotch/hoppscotch/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [docling-project/docling](https://github.com/docling-project/docling) | Python | ★ 72.7k | [1](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Python | ★ 70.2k | [1](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Python | ★ 70.3k | [1](https://github.com/HKUDS/DeepTutor/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | JavaScript | ★ 67.9k | [1](https://github.com/chartjs/Chart.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [multica-ai/multica](https://github.com/multica-ai/multica) | Go | ★ 62.6k | [1](https://github.com/multica-ai/multica/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Rust | ★ 57.9k | [2](https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [multica-ai/multica](https://github.com/multica-ai/multica) | Go | ★ 62.7k | [1](https://github.com/multica-ai/multica/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Rust | ★ 58.7k | [2](https://github.com/storytold/craft-anything/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [mozilla/pdf.js](https://github.com/mozilla/pdf.js) | JavaScript | ★ 54.3k | [1](https://github.com/mozilla/pdf.js/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [pixijs/pixijs](https://github.com/pixijs/pixijs) | TypeScript | ★ 49.4k | [1](https://github.com/pixijs/pixijs/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | Python | ★ 49.1k | [1](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
@@ -36,13 +36,13 @@ Pull requests by [@SrkianFardin25](https://github.com/SrkianFardin25) to other p
 | [is-a-dev/register](https://github.com/is-a-dev/register) | JavaScript | ★ 12.3k | [1](https://github.com/is-a-dev/register/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [vega/vega](https://github.com/vega/vega) | JavaScript | ★ 12.1k | [1](https://github.com/vega/vega/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
 | [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) | Go | ★ 11.4k | [1](https://github.com/pocket-id/pocket-id/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 0 |
-| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Python | ★ 10.1k | [1](https://github.com/beenuar/AiSOC/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Python | ★ 10.2k | [1](https://github.com/beenuar/AiSOC/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [spyder-ide/spyder](https://github.com/spyder-ide/spyder) | Python | ★ 9.4k | [1](https://github.com/spyder-ide/spyder/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [thinkrail/thinkrail](https://github.com/thinkrail/thinkrail) | TypeScript | ★ 8.7k | [1](https://github.com/thinkrail/thinkrail/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [crocodilestick/Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) | Python | ★ 7.0k | [1](https://github.com/crocodilestick/Calibre-Web-Automated/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [testcontainers/testcontainers-go](https://github.com/testcontainers/testcontainers-go) | Go | ★ 5.1k | [1](https://github.com/testcontainers/testcontainers-go/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [statamic/cms](https://github.com/statamic/cms) | PHP | ★ 4.9k | [1](https://github.com/statamic/cms/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
-| [code-charity/youtube](https://github.com/code-charity/youtube) | JavaScript | ★ 4.7k | [1](https://github.com/code-charity/youtube/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
+| [code-charity/youtube](https://github.com/code-charity/youtube) | JavaScript | ★ 4.8k | [1](https://github.com/code-charity/youtube/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [morpheus65535/bazarr](https://github.com/morpheus65535/bazarr) | Python | ★ 4.5k | [1](https://github.com/morpheus65535/bazarr/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
 | [wookayin/gpustat](https://github.com/wookayin/gpustat) | Python | ★ 4.4k | [1](https://github.com/wookayin/gpustat/pulls?q=is%3Apr+author%3ASrkianFardin25) | 0 | 1 |
 | [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo) | TypeScript | ★ 4.1k | [1](https://github.com/lingdojo/kana-dojo/pulls?q=is%3Apr+author%3ASrkianFardin25) | 1 | 0 |
